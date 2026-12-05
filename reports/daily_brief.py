@@ -157,7 +157,7 @@ def build(content_path: Path) -> Path:
     st = []
     gen = datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M UTC")
     st += [Paragraph(f"GEO-MACRO DAILY BRIEF  ·  {c['date']}", S["title"]),
-           Paragraph(f"Geopolitik &amp; geo-ekonomi global → dampak ke watchlist (BTC, ETH, HYPE, LIGHTER, DXY, USDIDR, XAUUSD) · fokus worst case · dibuat {gen} · {c.get('data_note', '')}", S["sub"]),
+           Paragraph(f"Geopolitik &amp; geo-ekonomi global → dampak ke watchlist (BTC, ETH, SOL, XRP, DXY, USDIDR, XAUUSD) · fokus worst case · dibuat {gen} · {c.get('data_note', '')}", S["sub"]),
            Spacer(1, 6)]
 
     # Risk banner
@@ -198,7 +198,7 @@ def build(content_path: Path) -> Path:
 
     st.append(Paragraph("4. Skenario Worst Case (2–6 minggu)", S["h1"]))
     st.append(Paragraph("Probabilitas = estimasi subjektif analis, bukan model kuantitatif.", S["small"]))
-    rows = [["Skenario", "Prob.", "Pemicu", "USD (DXY · USDIDR)", "BTC / ETH", "HYPE / LIGHTER · XAU"]] + [
+    rows = [["Skenario", "Prob.", "Pemicu", "USD (DXY · USDIDR)", "BTC / ETH", "SOL / XRP · XAU"]] + [
         [f"<b>{w['scenario']}</b>", w["prob"], w["trigger"], w["usd"], w["btc"], w.get("alts", "")] for w in c["worst_case"]]
     st.append(table(rows, [W * x for x in (.14, .07, .22, .18, .19, .20)], header_bg=RED))
 
@@ -210,7 +210,7 @@ def build(content_path: Path) -> Path:
         rows = [["Ticker", "D1 (bias)", "H4", "M30 (eksekusi)", "Alignment", "OB/FVG terdekat atas · bawah"]] + [
             [r["ticker"], r["d1"], r["h4"], r["m30"], r["align"], r["zones"]] for r in c["smc_table"]]
         st.append(table(rows, [W * x for x in (.10, .17, .16, .17, .14, .26)]))
-        st.append(Paragraph("BTCUSDT, ETHUSDT, HYPEUSDT.P: OB/FVG/struktur dari indikator TradingView \"SMC Export - LuxAlgo OB FVG + Structure\" (logika Order Block Detector &amp; Fair Value Gap [LuxAlgo]). "
+        st.append(Paragraph("BTCUSDT, ETHUSDT, SOLUSDT, XRPUSDT (D1/H4/M30), DXY, XAUUSD, USDIDR: OB/FVG/struktur dari indikator TradingView \"SMC Export - LuxAlgo OB FVG + Structure\" (logika Order Block Detector &amp; Fair Value Gap [LuxAlgo]). "
                             "Ticker lain: utils/smc_detector.py dari OHLCV TradingView (bar yang belum close dibuang). "
                             "Bila detector kekurangan swing atau tertinggal (lag 5 bar), bacaan manual ditandai *.", S["small"]))
     st.append(Paragraph("6b. Chart SMC BTC (D1 &amp; H4)", S["h1"]))

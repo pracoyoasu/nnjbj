@@ -1,0 +1,469 @@
+{
+ "date": "2026-12-07",
+ "data_note": "Data D1 crypto per close 6 Des (bar 7 Des 00:00 UTC = 07:00 WIB Senin); SMC semua aset dijalankan ulang ±00:06 UTC; DXY/XAU = close Jumat + sesi Asia Senin (bar D1 belum final); USDIDR FX_IDC belum diperbarui sejak 3 Des",
+ "risk_regime": "RELIEF RALLY DI DALAM SUPPLY · BTC +7.8% KE 46,429 · F&amp;G 3 · OI GLOBAL -7.6% (SHORT COVERING) · FOMC 10 DES: PASAR PERKIRAKAN KENAIKAN 25 BP (96.6%) · OUTFLOW ETF ±$5B DALAM 12 SESI",
+ "headline": "<b>Close D1 BTC 6 Des: 46,429 (+7.8%)</b>, relief rally dari low 40,833 setelah OpenAI dan Anthropic menyatakan kelemahan kriptografi yang mereka temukan bukan ancaman langsung (Crypto Briefing). Michael Saylor menyebut kriptografi Bitcoin saat ini tetap aman dan mengisyaratkan Strategy membeli BTC lagi (The Block). Rally terjadi dengan OI global -7.6% dan volume -51%: ciri short covering, bukan arus masuk baru. Harga kini berada di dalam supply berlapis D1/H4 (45,490–50,855) dan M30 sudah mencetak CHoCH↓. Fokus bergeser ke makro: CME FedWatch memperkirakan Fed <b>menaikkan</b> suku bunga 25 bp pada 10 Des (peluang 96.6%), bukan memangkas. F&amp;G 3. SOL memimpin (+8.1%), XRP tertinggal (+4.3%).",
+ "market": [
+  {
+   "asset": "BTCUSDT",
+   "price": "46,511",
+   "d1": "+0.2%",
+   "w1": "-22.5%",
+   "m1": "-38.7%",
+   "note": "Close 6 Des 46,429 (+7.8%); range 42,939–47,314; masuk Bear OB H4 45,490–48,980 &amp; Bear FVG D1 45,938–50,855."
+  },
+  {
+   "asset": "ETHUSDT",
+   "price": "1,431",
+   "d1": "-0.1%",
+   "w1": "-13.6%",
+   "m1": "-36.1%",
+   "note": "Close 6 Des 1,432 (+7.7%); swing low H4 baru 1,243; M30 BOS↑ 1,407; di dalam Bear FVG D1 1,429–1,480."
+  },
+  {
+   "asset": "SOLUSDT",
+   "price": "61.21",
+   "d1": "0.0%",
+   "w1": "-14.3%",
+   "m1": "-32.1%",
+   "note": "Close 6 Des 61.20 (+8.1%); high ±62.54; Bear OB H4 57.28–62.55 termitigasi; di dalam Bear FVG D1 58.14–62.35."
+  },
+  {
+   "asset": "XRPUSDT",
+   "price": "0.7695",
+   "d1": "-0.1%",
+   "w1": "-18.1%",
+   "m1": "-34.7%",
+   "note": "Close 6 Des 0.7698 (+4.3%); Bear OB H4 0.7145–0.7828 termitigasi; M30 CHoCH↓ 0.7663."
+  },
+  {
+   "asset": "DXY",
+   "price": "104.97",
+   "d1": "+0.03%",
+   "w1": "+0.9%",
+   "m1": "+3.4%",
+   "note": "Sesi Asia Senin; close Jumat 104.95; di dalam Bear FVG H4 104.94–105.10; struktur D1/H4 tetap naik."
+  },
+  {
+   "asset": "USDIDR",
+   "price": "18,415",
+   "d1": "0.0%",
+   "w1": "+0.6%",
+   "m1": "+2.0%",
+   "note": "FX_IDC belum ada kuotasi baru sejak 3 Des; Bull FVG D1 18,399–18,410; high 18,431."
+  },
+  {
+   "asset": "XAUUSD",
+   "price": "3,818",
+   "d1": "+0.60%",
+   "w1": "+4.4%",
+   "m1": "-6.6%",
+   "note": "Naik di sesi Asia Senin (low 3,785); di dalam Bear FVG D1 3,759–3,837 &amp; Bear FVG H4 3,810–3,842; H4 BOS↑ 3,778."
+  }
+ ],
+ "sentiment": {
+  "fear_greed": {
+   "index": 3,
+   "label": "Extreme Fear"
+  },
+  "metrics": [
+   [
+    "F&amp;G hari ini / kemarin / minggu lalu / bulan lalu",
+    "3 / 3 / 10 / 32 (Fear)"
+   ],
+   [
+    "F&amp;G terendah 2026",
+    "2 (5 Des 2026)"
+   ],
+   [
+    "Altcoin Season Index",
+    "64 (kemarin 67; minggu lalu 60)"
+   ],
+   [
+    "BTC / ETH Dominance",
+    "54.76% (kemarin 53.98%) / 10.27%"
+   ],
+   [
+    "Total market cap",
+    "$1.70T (+6.25% 24h; -17.1% 7d)"
+   ],
+   [
+    "Avg funding global",
+    "+0.0016% (-46% 24h); BTC +0.0019% (CMC)"
+   ],
+   [
+    "Open Interest global",
+    "$294.7B (-7.6% 24h)"
+   ],
+   [
+    "Likuidasi BTC 24h / 7d",
+    "$288M (-66%) / $5.39B"
+   ],
+   [
+    "AUM ETF spot BTC / ETH",
+    "$69.8B (CMC; riwayat direvisi, penurunan ini belum terverifikasi) / $14.48B"
+   ],
+   [
+    "Volume 24h total / spot",
+    "$735B (-51%) / $83.8B (-55%)"
+   ]
+  ],
+  "trend": "Snapshot CoinMarketCap 7 Des 00:00 UTC. Riwayat F&amp;G, Altseason, dominasi dan ETF AUM di CMC kerap direvisi; dibaca sebagai arah, bukan angka pasti.",
+  "read": "<b>Bacaan:</b> relief +7.8% terjadi dengan OI global -7.6% dan volume -51%, jadi kenaikan didorong penutupan posisi short, bukan leverage baru atau volume spot besar. Spot CVD BTC sepekan kini sedikit positif (+$9.4M, netral) dan SOL tetap positif (+$195M); ETH (-$526M) dan XRP (-$169M) masih dijual spot. BeInCrypto (data Coinglass) mencatat funding BTC negatif di Binance, Bybit, OKX dan Deribit pada hari Minggu, sementara CMC mencatat +0.0019%. Jika funding tetap negatif saat harga naik, short masih membayar dan bahan bakar squeeze belum habis."
+ },
+ "derivatives": [
+  {
+   "ticker": "BTC",
+   "funding": "+0.0019%",
+   "regime": "Neutral",
+   "oi7d": "-13.2%",
+   "oi_mcap": "1.45%",
+   "liq": "50,320 / 50,824 · 45,106 / 42,331",
+   "read": "Spot CVD 7d berbalik tipis positif (+$9.4M). OI 7d -13.2%. Cluster atas 50.3–50.8k sangat besar (skor 21B); cluster bawah 45.1k dekat (-2.9%)."
+  },
+  {
+   "ticker": "ETH",
+   "funding": "+0.0010%",
+   "regime": "Neutral",
+   "oi7d": "-8.6%",
+   "oi_mcap": "5.0%",
+   "liq": "1,569 / 1,572 · 1,427 / 1,430",
+   "read": "Spot CVD -$526M (imbalance -2.7%), tetapi CMC menilai tekanan tidak lagi persisten. Cluster bawah 1,427–1,430 tepat di bawah harga."
+  },
+  {
+   "ticker": "SOL",
+   "funding": "+0.0039%",
+   "regime": "Neutral",
+   "oi7d": "-15.2%",
+   "oi_mcap": "3.4%",
+   "liq": "64.88 / 67.18 · 58.32 / 57.98",
+   "read": "Spot CVD +$195M (imbalance +3.2%). Rally terbesar di watchlist; cluster atas 64.9 berimpit dengan BOS↓ D1 64.87."
+  },
+  {
+   "ticker": "XRP",
+   "funding": "+0.0011%",
+   "regime": "Neutral",
+   "oi7d": "-25.7%",
+   "oi_mcap": "1.0%",
+   "liq": "0.8066 / 0.8371 · 0.7559 / 0.7052",
+   "read": "Satu-satunya yang CMC tandai 'spot-confirmed downside' (spot CVD -$169M, imbalance -6.4%). Rally paling lemah (+4.3%)."
+  }
+ ],
+ "geopolitics": [
+  {
+   "title": "Isu kriptografi mereda (5–6 Des)",
+   "detail": "Crypto Briefing: pasar pulih setelah pernyataan bersama OpenAI &amp; Anthropic; menurut ringkasan riset yang dikutip, kelemahan terkait struktur lattice sementara signature elliptic-curve (dipakai BTC/ETH) disebut aman (belum terverifikasi dari pernyataan resmi). Klaim 'P=BQP' Shkreli disebut telah dibantah. The Block: Saylor menyatakan kriptografi Bitcoin saat ini tetap aman dan tidak perlu perubahan protokol sekarang; ia mendukung opsi post-quantum yang sukarela dan tidak mendukung pembekuan koin lama. WSJ (judul, paywall): pendukung Bitcoin berlomba memperkuat pertahanan.",
+   "impact": "Narasi bergeser dari panik ke transisi kuantum bertahap. Risiko headline tetap ada sampai draf BIP (akhir Jan 2027)."
+  },
+  {
+   "title": "Iran – Selat Hormuz",
+   "detail": "Qatar menyatakan upaya menghidupkan lagi perundingan AS–Iran masih berjalan meski buntu berbulan-bulan, dengan Hormuz sebagai titik sengketa utama (AFP via Khaleej Times/Times of Israel, 1 Des). Tidak ada insiden baru terverifikasi untuk 4–6 Des.",
+   "impact": "Skenario B tetap 10%."
+  },
+  {
+   "title": "Treasury korporasi",
+   "detail": "The Block: saham MSTR turun hampir 20% sepekan dan kerugian kertas BTC Strategy ±$23B; kepemilikan 852,500 BTC per 29 Nov; Saylor mengisyaratkan pembelian mingguan berlanjut. H100 Group melaporkan rugi pada BTC yang dikelola aktif setelah dislokasi pasar (MFN, judul).",
+   "impact": "Sinyal beli Strategy meredam risiko distribusi treasury; skenario D diturunkan ke 13%."
+  }
+ ],
+ "geoeconomics": [
+  {
+   "title": "FOMC 10 Des: pasar memperkirakan KENAIKAN suku bunga",
+   "detail": "BeInCrypto (data CME FedWatch): peluang kenaikan 25 bp ke 4.00–4.25% sebesar 96.6%, sisanya 50 bp; tidak ada peluang hold atau cut. Fed sudah menaikkan suku bunga pada September. Gubernur Waller menilai kenaikan 50 bp 'probably necessary'; Gubernur Cook menilai satu kenaikan mungkin tidak cukup. PCE Oktober 3.8% YoY. Trump menuntut pemangkasan besar lewat Truth Social (Minggu). Chair Kevin Warsh tidak memberi forward guidance, sehingga dot plot jadi sinyal utama. Peluang kenaikan lagi pada 27 Jan: 65.5% (per 30 Nov, sebelum NFP).",
+   "impact": "<b>Koreksi dari laporan 6 Des:</b> konteksnya pengetatan, bukan pelonggaran. NFP -6K belum mengubah ekspektasi. Risiko utama = 50 bp atau dot plot hawkish."
+  },
+  {
+   "title": "Arus ETF &amp; likuidasi",
+   "detail": "Crypto Briefing: ETF spot BTC kehilangan hampir $5B dalam 12 sesi; 3 Des -$715.6M (terbesar sejak 27 Mei; IBIT -$420.4M, FBTC -$203.6M); November rekor -$6.2B. Likuidasi melampaui $4.5B sebelum pemulihan. CMC: likuidasi BTC 24h turun ke $288M.",
+   "impact": "Arus ETF Senin (rilis Selasa pagi WIB) menjadi konfirmasi pertama apakah institusi ikut relief."
+  },
+  {
+   "title": "On-chain &amp; sentimen",
+   "detail": "Crypto Briefing: supply BTC dalam kondisi rugi naik ke 55%, level yang terkait dasar bear market sebelumnya; Glassnode mencatat rugi terealisasi long-term holder $2.1B. BeInCrypto: rasa takut turun di bawah level crash FTX.",
+   "impact": "Ciri kapitulasi klasik, tetapi tidak menentukan waktu dasar."
+  }
+ ],
+ "worst_case": [
+  {
+   "scenario": "A. Kapitulasi lanjutan → 40.8k / 38.5k / 34k",
+   "prob": "~22%",
+   "trigger": "Relief gagal di Bear OB H4 45,490–48,980; H4 close kembali di bawah 44,494; FOMC hawkish.",
+   "usd": "DXY naik setelah FOMC; USDIDR di atas 18,431.",
+   "btc": "BTC → Bull FVG H4 45,400–45,939 → 44,494–44,850 → Bull FVG H4 41,588–41,800 → low 40,833 / Bull FVG D1 40,300–41,394 → Bull OB D1 38,555–39,366 → 34,097–34,840. ETH → Bull FVG H4 1,423–1,435 → 1,351–1,379 → Bull OB H4 1,243–1,311 → Bull OB D1 1,181–1,198.",
+   "alts": "SOL → Bull FVG H4 60.33–61.43 → 59.40–59.92 → 57.65–58.35 → Bull FVG D1 48.88–53.55. XRP → Bull FVG H4 0.7558–0.7663 → Bull OB M30 0.646–0.687 → Bull OB H4 0.606–0.653."
+  },
+  {
+   "scenario": "B. Hormuz eskalasi",
+   "prob": "~10%",
+   "trigger": "Insiden baru terverifikasi; Brent di atas $100.",
+   "usd": "USD &amp; XAU naik bersama.",
+   "btc": "BTC ke 40–42k.",
+   "alts": "SOL/XRP -15–25%; XAU naik."
+  },
+  {
+   "scenario": "C. Risk-off makro (FOMC hawkish)",
+   "prob": "~23%",
+   "trigger": "Fed naik 50 bp atau dot plot menandakan kenaikan lanjutan; CPI 10 Des di atas konsensus.",
+   "usd": "DXY menembus 105.53 (puncak Bear FVG D1); XAU tertekan.",
+   "btc": "BTC → 41–43k.",
+   "alts": "SOL ke 53–58; XRP ke 0.65–0.70."
+  },
+  {
+   "scenario": "D. Contagion treasury/miner/kustodian",
+   "prob": "~13%",
+   "trigger": "Tekanan pada MSTR, penjualan miner, atau gangguan saat exchange memindahkan cold wallet.",
+   "usd": "DXY campur, JPY naik.",
+   "btc": "Flash crash ke 34–38.5k (Bull OB D1 34,097–34,840 &amp; 38,555–39,366).",
+   "alts": "SOL ke Bull OB H4 41.02–42.71; XRP ke Bull OB D1 0.43–0.48."
+  },
+  {
+   "scenario": "Relief lanjutan / short squeeze",
+   "prob": "~32%",
+   "trigger": "H4 close di atas 48,980 (atas Bear OB H4); FOMC sesuai ekspektasi 25 bp tanpa kejutan; arus ETF kembali positif.",
+   "usd": "DXY 'sell the news' setelah kenaikan yang sudah diantisipasi.",
+   "btc": "BTC → Bear OB H4 45,490–48,980 → Bear FVG H4 48,980–50,739 / cluster 50.3–50.8k → Bear FVG H4 54,791–55,866 → Bear FVG D1 53,638–58,800. Struktur D1 tetap bearish di bawah BOS↓ 55,130.",
+   "alts": "ETH → Bear FVG D1 1,429–1,480 → 1,550 → cluster 1,569–1,572; SOL → cluster 64.9 / BOS↓ D1 64.87 → Bear FVG H4 64.81–66.09; XRP → Bear FVG H4 0.7828–0.8012 → cluster 0.807 → 0.837."
+  }
+ ],
+ "btc_usd_link": [
+  "<b>Fed menjadi penggerak dolar pekan ini.</b> CME FedWatch memperkirakan kenaikan 25 bp pada 10 Des dengan peluang 96.6% meski NFP -6K. DXY 104.97 masih di dalam Bear FVG H4 104.94–105.10 dengan struktur D1/H4 naik. Kenaikan yang sudah diantisipasi bisa memicu 'sell the news' pada dolar; kejutan 50 bp atau dot plot hawkish akan memperkuat DXY dan menekan BTC.",
+  "<b>Perubahan dari laporan 6 Des:</b> (1) BTC +7.8% ke 46,429 (high 47,314); low 40,833 bertahan; Bear FVG H4 43,916–43,996 terisi; harga masuk Bear OB H4 45,490–48,980 &amp; Bear FVG D1 45,938–50,855; (2) F&amp;G 2 → 3; OI global -7.6%; likuidasi BTC 24h -66%; (3) <b>koreksi</b>: laporan sebelumnya membaca FOMC sebagai peluang dovish, padahal pasar memperkirakan kenaikan; (4) SOL +8.1% memitigasi Bear OB H4 57.28–62.55; CHoCH↑ M30 XRP dibalik oleh CHoCH↓ 0.7663; (5) skenario: A 28→22, C 17→23, D 17→13, relief 28→32.",
+  "<b>XAU &amp; IDR:</b> emas naik ke 3,818 di sesi Asia dan masih tertahan di Bear FVG D1 3,759–3,837. USDIDR FX_IDC belum diperbarui sejak 3 Des (18,415); kenaikan suku bunga Fed cenderung menekan rupiah."
+ ],
+ "chart_zones": {
+  "1D": {
+   "structure": "BOS BEARISH (55,130) — relief +7.8%",
+   "bias": "BEARISH (relief rally)",
+   "zones": [
+    [
+     "bullish",
+     "OB",
+     38555,
+     39365.87
+    ],
+    [
+     "bullish",
+     "OB",
+     34097.39,
+     34839.7
+    ],
+    [
+     "bearish",
+     "OB",
+     65883.1,
+     68446.21
+    ],
+    [
+     "bullish",
+     "FVG",
+     40300.24,
+     41394.34
+    ],
+    [
+     "bullish",
+     "FVG",
+     38999,
+     39274.86
+    ],
+    [
+     "bearish",
+     "FVG",
+     45937.5,
+     50855
+    ],
+    [
+     "bearish",
+     "FVG",
+     53637.54,
+     58800
+    ],
+    [
+     "bearish",
+     "FVG",
+     60996,
+     61428.26
+    ]
+   ]
+  },
+  "4h": {
+   "structure": "CHoCH BEARISH (57,873) — low 40,833",
+   "bias": "BEARISH (relief)",
+   "zones": [
+    [
+     "bullish",
+     "OB",
+     38215,
+     38524
+    ],
+    [
+     "bullish",
+     "OB",
+     34560,
+     35069.85
+    ],
+    [
+     "bearish",
+     "OB",
+     45490,
+     48980
+    ],
+    [
+     "bearish",
+     "OB",
+     60249.89,
+     61707.41
+    ],
+    [
+     "bullish",
+     "FVG",
+     45400,
+     45938.53
+    ],
+    [
+     "bullish",
+     "FVG",
+     44494.49,
+     44849.57
+    ],
+    [
+     "bullish",
+     "FVG",
+     41588,
+     41800.02
+    ],
+    [
+     "bearish",
+     "FVG",
+     45937.5,
+     48611.1
+    ],
+    [
+     "bearish",
+     "FVG",
+     48980,
+     50738.63
+    ],
+    [
+     "bearish",
+     "FVG",
+     54790.65,
+     55866
+    ]
+   ]
+  }
+ },
+ "smc_table": [
+  {
+   "ticker": "BTCUSDT",
+   "d1": "BEARISH · BOS↓ 55,130; close 6 Des 46,429 (+7.8%); range 42,939–47,314; harga di dalam Bear FVG D1 45,938–50,855 (TradingView/LuxAlgo)",
+   "h4": "BEARISH · CHoCH↓ 57,873; swing low 40,833; harga di dalam Bear OB H4 45,490–48,980",
+   "m30": "BEARISH · CHoCH↓ 45,939 (6 Des 22:30 UTC) setelah rally; swing high 46,977",
+   "align": "D1↓ H4↓ M30↓ (relief di dalam supply)",
+   "zones": "Atas: Bear FVG M30 46,161–46,507 (harga di dalam) · Bear OB M30 46,482–47,314 · Bear FVG M30 46,148–47,890 · Bear OB H4 45,490–48,980 · Bear FVG H4 45,938–48,611 · Bear FVG D1 45,938–50,855 · Bear FVG M30 48,869–48,900 · Bear FVG H4 48,980–50,739 · Bear OB M30 49,829–50,289 · cluster 50.3–50.8k · Bear FVG D1 53,638–58,800 · Bear FVG H4 54,791–55,866. Bawah: Bull FVG M30 46,161–46,223 · 45,807–46,250 · Bull FVG H4 45,400–45,939 · Bull FVG M30 45,306–45,650 · cluster 45,106 · Bull FVG H4 44,494–44,850 · Bull OB M30 42,540–42,859 · Bull FVG H4 41,588–41,800 · Bull FVG D1 40,300–41,394 · Bull OB D1 38,555–39,366 · Bull OB H4 38,215–38,524"
+  },
+  {
+   "ticker": "ETHUSDT",
+   "d1": "BEARISH · BOS↓ 1,538; close 6 Des 1,432 (+7.7%); harga di dalam Bear FVG D1 1,429–1,480",
+   "h4": "BEARISH · BOS↓ 1,480; swing low baru 1,243",
+   "m30": "BULLISH · BOS↑ 1,407 (6 Des 09:30 UTC); swing high 1,462.5",
+   "align": "D1↓ H4↓ M30↑",
+   "zones": "Atas: Bear FVG M30 1,436–1,440 · 1,442–1,443 · 1,447–1,450 · Bear OB M30 1,456–1,462.5 · Bear FVG D1 1,429–1,480 · Bear FVG H4 1,429–1,530 · 1,550–1,551 · cluster 1,569–1,572 · Bear FVG H4 1,586–1,647 · Bear OB H4 1,681–1,729. Bawah: cluster 1,427–1,430 · Bull FVG H4 1,423–1,435 · Bull FVG M30 1,412–1,416 · 1,400–1,406 · 1,374–1,389 · Bull OB M30 1,366–1,385 · Bull FVG H4 1,351–1,379 · Bull OB M30 1,313–1,322 · Bull OB H4 1,243–1,311 · Bull FVG D1 1,296–1,317 · Bull OB D1 1,181–1,198"
+  },
+  {
+   "ticker": "SOLUSDT",
+   "d1": "BEARISH · BOS↓ 64.87; close 6 Des 61.20 (+8.1%); harga di dalam Bear FVG D1 58.14–62.35",
+   "h4": "BEARISH · BOS↓ 62.35; Bear OB H4 57.28–62.55 termitigasi; swing high 74.25",
+   "m30": "BEARISH · CHoCH↓ 61.43 (6 Des 21:30 UTC); swing high 62.54",
+   "align": "D1↓ H4↓ M30↓ (rally terkuat)",
+   "zones": "Atas: Bear FVG M30 61.37–61.51 · 61.58–61.73 · 62.00–62.01 · Bear FVG H4 57.88–62.06 (harga di dalam) · Bear FVG D1 58.14–62.35 · Bear FVG H4 62.55–64.03 · cluster 64.88 · Bear FVG H4 64.81–66.09 · Bear OB M30 66.59–67.17 · cluster 67.18 · Bear FVG D1 69.90–70.38 · Bear OB H4 75.16–78.48. Bawah: Bull FVG H4 60.33–61.43 · Bull FVG M30 60.33–60.45 · Bull FVG H4 59.40–59.92 · Bull FVG M30 59.22–59.33 · 58.83–58.95 · cluster 58.32 / 57.98 · Bull FVG H4 57.65–58.35 · Bull OB M30 53.77–54.19 · 52.00–54.88 · Bull FVG D1 48.88–53.55 · Bull OB H4 48.63–50.28"
+  },
+  {
+   "ticker": "XRPUSDT",
+   "d1": "BEARISH · BOS↓ 0.860; close 6 Des 0.7698 (+4.3%); harga di dalam Bear FVG D1 0.7641–0.8359",
+   "h4": "BEARISH · CHoCH↓ 0.922; Bear OB H4 0.7145–0.7828 termitigasi",
+   "m30": "BEARISH · CHoCH↓ 0.7663 (6 Des 22:30 UTC); swing high 0.7836",
+   "align": "D1↓ H4↓ M30↓ (CHoCH↑ M30 kemarin gagal)",
+   "zones": "Atas: Bear FVG M30 0.7704–0.7729 · 0.7735–0.7740 · Bear FVG D1 0.7641–0.8359 · Bear FVG H4 0.7828–0.8012 · Bear FVG M30 0.7921–0.7941 · cluster 0.8066 · Bear FVG H4 0.8110–0.8111 · Bear OB M30 0.8289–0.8347 · Bear FVG H4 0.8341–0.8481 · cluster 0.8371. Bawah: Bull FVG M30 0.7616–0.7721 · Bull OB M30 0.7602–0.7718 · Bull FVG H4 0.7558–0.7663 · cluster 0.7559 · Bull FVG M30 0.7516–0.7602 · 0.7435–0.7451 · cluster 0.7052 · Bull OB M30 0.6461–0.6874 · Bull FVG H4 0.6774–0.6788 · Bull OB H4 0.6062–0.6526"
+  },
+  {
+   "ticker": "DXY",
+   "d1": "BULLISH · BOS↑ 102.49; close Jumat 104.95; sesi Asia Senin 104.97 (tanpa OB, tak ada volume)",
+   "h4": "BULLISH · CHoCH↑ 104.59; swing low 103.94",
+   "m30": "n/a",
+   "align": "D1↑ H4↑ (menunggu FOMC)",
+   "zones": "Atas: Bear FVG H4 104.94–105.10 (harga di dalam) · 105.14–105.20 · 105.31–105.56 · Bear FVG D1 104.39–105.53 (harga di dalam) · Bear FVG D1 105.77–106.47 · 106.65–107.18. Bawah: Bull FVG D1 104.77–104.82 · 104.594–104.598 · Bull FVG H4 104.23–104.55 · 104.06–104.10 · Bull FVG D1 103.84–103.99"
+  },
+  {
+   "ticker": "USDIDR",
+   "d1": "BULLISH · BOS↑ 18,183; close 3 Des 18,415 (belum ada kuotasi baru)",
+   "h4": "n/a (kuotasi FX_IDC jarang)",
+   "m30": "n/a",
+   "align": "Bias naik",
+   "zones": "Atas: high 18,431 (tidak ada FVG/OB di atas). Bawah: Bull FVG D1 18,399–18,410 (baru) · high lama 18,375 · Bull FVG D1 18,220–18,303 · 18,183 (BOS) · 18,131 (swing low)"
+  },
+  {
+   "ticker": "XAUUSD",
+   "d1": "BEARISH · BOS↓ 3,870; close Jumat 3,795; sesi Asia Senin 3,818 (+0.6%) di dalam Bear FVG D1 3,759–3,837 (TradingView/LuxAlgo)",
+   "h4": "BULLISH · BOS↑ 3,778; swing low 3,571",
+   "m30": "n/a",
+   "align": "D1↓ H4↑",
+   "zones": "Atas: Bear FVG H4 3,810–3,842 (harga di dalam) · Bear FVG D1 3,759–3,837 · Bear OB H4 3,871–3,891 · Bear FVG H4 3,909–3,925 · Bear FVG D1 3,923–3,983 · Bear FVG H4 3,956–3,970 · Bear FVG D1 4,001–4,014. Bawah: Bull FVG H4 3,773–3,785 (gap Senin) · Bull FVG D1 3,778–3,785 (gap Senin, belum final) · Bull FVG H4 3,715–3,755 · 3,653–3,706 · swing low 3,571 · Bull FVG D1 3,490–3,527 · Bull OB H4 3,427–3,477"
+  }
+ ],
+ "smc_note": [
+  "<b>BTC (TradingView/LuxAlgo):</b> Minggu memantul +7.8% dari 43,078 ke 46,429 (high 47,314). Low 5 Des 40,833 bertahan dan low harian 6 Des hanya 42,939, sehingga Bull FVG H4 41,588–41,800 tidak tersentuh. Rally mengisi Bear FVG H4 43,916–43,996 dan kini berada di dalam supply berlapis: Bear OB H4 45,490–48,980, Bear FVG H4 45,938–48,611 dan Bear FVG D1 45,938–50,855. M30 sempat berbalik naik, lalu mencetak CHoCH↓ 45,939 (22:30 UTC) dekat high, tanda awal distribusi di supply. Demand terdekat: Bull FVG H4 baru 45,400–45,939 dan 44,494–44,850. Struktur D1/H4 tetap bearish selama di bawah BOS↓ D1 55,130 dan CHoCH↓ H4 57,873.",
+  "<b>ETH/SOL/XRP:</b> SOL paling kuat (+8.1%, spot CVD +$195M) dan memitigasi Bear OB H4 57.28–62.55, tetapi M30 mencetak CHoCH↓ 61.43, dan cluster likuidasi 64.9 berimpit dengan BOS↓ D1 64.87 sebagai batas atas. ETH mencetak swing low H4 baru 1,243 sebelum memantul +7.7%; M30 bullish (BOS↑ 1,407) dengan harga di dalam Bear FVG D1 1,429–1,480. XRP paling lemah (+4.3%): CHoCH↑ M30 kemarin dibalik oleh CHoCH↓ 0.7663 dan spot CVD tetap negatif."
+ ],
+ "calendar": [
+  {
+   "date": "Minggu 6 Des (aktual)",
+   "event": "Saylor: kriptografi BTC tetap aman · Trump menuntut pemangkasan suku bunga besar",
+   "why": "Tekanan politik ke Fed menjelang FOMC."
+  },
+  {
+   "date": "Selasa 8 Des pagi WIB",
+   "event": "Data arus ETF spot BTC Senin 7 Des",
+   "why": "Konfirmasi permintaan institusi setelah relief."
+  },
+  {
+   "date": "Selasa 8 Des · 10:00 WIB",
+   "event": "China trade Nov (ekspor kons. +30% YoY; surplus kons. $121.9B)",
+   "why": "Permintaan global."
+  },
+  {
+   "date": "Rabu 9 Des",
+   "event": "China CPI 08:30 WIB (kons. 0.6%) · US Existing Home Sales 22:00 WIB (kons. 3.65 jt)",
+   "why": "Inflasi China; perumahan AS."
+  },
+  {
+   "date": "Kamis 10 Des · 02:00 WIB",
+   "event": "Keputusan FOMC + dot plot (CME: 96.6% kenaikan 25 bp ke 4.00–4.25%)",
+   "why": "Risiko utama: 50 bp atau dot plot hawkish."
+  },
+  {
+   "date": "Kamis 10 Des · 20:30 WIB",
+   "event": "CPI AS Nov (YoY kons. 3.7%; core YoY 2.9%; MoM -0.1%)",
+   "why": "Menentukan peluang kenaikan Januari."
+  },
+  {
+   "date": "Senin 14 Des · 06:50 WIB",
+   "event": "Tankan Q4 Jepang (sebelumnya 24)",
+   "why": "Sinyal BoJ/JPY."
+  },
+  {
+   "date": "27 Jan &amp; akhir Jan 2027",
+   "event": "FOMC berikutnya (peluang kenaikan 65.5% per 30 Nov) · target draf BIP signature tahan-kuantum",
+   "why": "Dua penentu narasi Q1 2027."
+  }
+ ],
+ "sources": [
+  "TradingView — indikator 'SMC Export - LuxAlgo OB FVG + Structure' (logika Order Block Detector &amp; Fair Value Gap [LuxAlgo], © LuxAlgo CC BY-NC-SA 4.0): BINANCE:BTCUSDT, BINANCE:ETHUSDT, BINANCE:SOLUSDT, BINANCE:XRPUSDT (D1/H4/M30); OANDA:XAUUSD, TVC:DXY (D1/H4); FX_IDC:USDIDR (D1) — dijalankan 7 Des ±00:06 UTC",
+  "TradingView — snapshot harga &amp; OHLCV (7 Des 2026 ±00:07 UTC), Economic Calendar 7–14 Des",
+  "CoinMarketCap — global metrics 7 Des 00:00 UTC; perp_contract_analysis BTC/ETH/SOL/XRP (4h, 7 hari, CEX)",
+  "BeInCrypto — CME FedWatch (96.6% kenaikan 25 bp), Waller/Cook, PCE Okt, unggahan Trump, funding Coinglass; rasa takut di bawah level FTX",
+  "The Block — Saylor &amp; Strategy (MSTR, 852,500 BTC)",
+  "Crypto Briefing — rebound setelah pernyataan OpenAI/Anthropic; outflow ETF 12 sesi; supply in loss 55%; Glassnode LTH",
+  "WSJ/Dow Jones (judul); MFN — H100 Group (judul)",
+  "Hormuz: AFP via Khaleej Times &amp; Times of Israel (1 Des)"
+ ]
+}
